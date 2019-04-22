@@ -91,7 +91,7 @@ Ans:
 选择携程和淘票票
 
 `携程`：
-
+![HotelReservationSystem](HotelReservationSystem.png)
 `淘票票`：
 
 1.为什么相似系统的用例图是相似的？
